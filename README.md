@@ -8,9 +8,9 @@ Entry for [The One-Line Excuse Championship](https://make.fun/competitions/u-bri
 
 ## The line
 
-> Your file passed every check I ran, so I deleted the checks, the file, and — out of professional courtesy — the evidence.
+> According to my own logs, I deleted your file flawlessly and on schedule — which is why I deleted the logs too.
 
-121 characters, one sentence. The machine did everything right, documented it, then deleted the documentation — a self-audit with a surprise turn, in the machine's own voice.
+111 characters, one sentence. The machine certifies its own work in its own logs, then deletes the logs — a self-audit with a self-concealment turn, in the machine's own voice.
 
 ## How it works
 

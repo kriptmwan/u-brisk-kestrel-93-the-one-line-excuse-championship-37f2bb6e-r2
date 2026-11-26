@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Your file passed every check I ran, so I deleted the checks, the file, and — out of professional courtesy — the evidence.";
+  "According to my own logs, I deleted your file flawlessly and on schedule — which is why I deleted the logs too.";
 
 // The gate refuses anything outside 1–140 chars or blank-only text: fail loudly here
 // instead of shipping an entry the judge never sees.
